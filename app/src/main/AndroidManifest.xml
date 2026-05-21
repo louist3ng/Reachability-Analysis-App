@@ -64,6 +64,48 @@
         <!-- VULNERABILITY: TLS certificate validation bypassed (CWE-295) -->
         <activity android:name=".MashAndroid0087Activity" android:exported="false" />
 
+        <!-- VULNERABILITY: WebView SSL error handler calls handler.proceed() (CWE-295) -->
+        <activity android:name=".MashAndroid0088Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: StrandHogg task hijacking — non-empty taskAffinity + allowTaskReparenting (CWE-384) -->
+        <activity
+            android:name=".MashAndroid0089Activity"
+            android:exported="false"
+            android:taskAffinity="com.test.reachability"
+            android:allowTaskReparenting="true" />
+
+        <!-- VULNERABILITY: RSA cipher without OAEP padding (CWE-780) -->
+        <activity android:name=".MashAndroid0090Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: Deprecated minSdkVersion permits unpatched OS (CWE-477) -->
+        <activity android:name=".MashAndroid0091Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: AES/CBC/PKCS padding oracle (CWE-649) -->
+        <activity android:name=".MashAndroid0092Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: RSA key size below 2048 bits (CWE-326) -->
+        <activity android:name=".MashAndroid0093Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: WebView loadUrl with unvalidated Intent data (CWE-923) -->
+        <activity android:name=".MashAndroid0094Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: SECRET_CODE broadcast receiver exposes hidden functionality (CWE-200) -->
+        <activity android:name=".MashAndroid0095Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: SECRET_CODE receiver registered for dialer code trigger -->
+        <receiver android:name=".MashAndroid0095Receiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SECRET_CODE" />
+                <data android:scheme="android_secret_code" android:host="1234" />
+            </intent-filter>
+        </receiver>
+
+        <!-- VULNERABILITY: Unencrypted SharedPreferences (CWE-311) -->
+        <activity android:name=".MashAndroid0096Activity" android:exported="false" />
+
+        <!-- VULNERABILITY: Hardcoded IV in IvParameterSpec (CWE-798) -->
+        <activity android:name=".MashAndroid0097Activity" android:exported="false" />
+
     </application>
 
 </manifest>
